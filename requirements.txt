@@ -1,0 +1,6 @@
+pandas
+scikit-optimize
+seaborn
+matplotlib
+sklearn
+xgboost
